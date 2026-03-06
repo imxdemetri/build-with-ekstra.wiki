@@ -19,3 +19,10 @@ Public repo:
 Public docs site:
 
 - `https://imxdemetri.github.io/build-with-ekstra/`
+
+Community and support:
+
+- Telegram: `https://t.me/ekstraai`
+- X: `https://x.com/ekstraai`
+- GitHub issues: `https://github.com/imxdemetri/build-with-ekstra/issues`
+- GitHub project board: `https://github.com/users/imxdemetri/projects`

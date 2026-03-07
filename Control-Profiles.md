@@ -18,7 +18,7 @@ Control profiles are how Ekstra can make motion reusable without baking product 
 
 The current public developer surface is intentionally honest:
 
-- `web-phone-pointer` is the first supported public starter
+- `web-phone-pointer` and `presentation-remote` are supported public starters
 - the broader controls package exposes a larger profile catalog
 - not every named profile is a fully shipped starter yet
 
@@ -30,7 +30,7 @@ That distinction matters. Today, the profile family is partly shipped and partly
 | --- | --- | --- | --- | --- |
 | `pointerBasic` | `pointer.basic` | Supported | `web-phone-pointer` | Primary supported public profile |
 | `pointerPrecision` | `pointer.precision` | Supported | none | Public metadata profile |
-| `presentationRemote` | `presentation.remote` | Preview | planned | Starter not yet shipped |
+| `presentationRemote` | `presentation.remote` | Supported | `presentation-remote` | Public starter for discrete deck navigation |
 | `orbit3d` | `orbit.3d` | Preview | planned | Starter not yet shipped |
 | `kioskNav` | `kiosk.nav` | Preview | none | Public metadata profile |
 | `mediaRemote` | `media.remote` | Preview | none | Public metadata profile |
@@ -41,7 +41,7 @@ That distinction matters. Today, the profile family is partly shipped and partly
 
 Interpret that correctly:
 
-- `web-phone-pointer` is the first end-to-end public slice
+- the current public proof is now both live pointer movement and discrete presentation control
 - the package-level profile catalog shows where the controls surface is going
 - additional starters and production-quality defaults will be added incrementally
 
@@ -81,4 +81,5 @@ The larger goal is a reusable family of motion-native control systems that can b
 
 - [Support Status](Support-Status)
 - [Web Phone Pointer](Web-Phone-Pointer)
+- [Presentation Remote](Presentation-Remote)
 - [Future Direction](Future-Direction)

@@ -26,10 +26,11 @@ That distinction matters because the internal Ekstra platform is broader than th
 | Browser bridge at `wss://ekstra.ai/ws` | Supported | Part of the current browser contract |
 | Phone IMU ingest at `https://ekstra.ai/api/phone-imu/ingest` | Supported | Current no-download onboarding path |
 | `web-phone-pointer` starter | Supported | Primary public starter |
+| `presentation-remote` starter | Supported | Second public starter proving a discrete command pattern |
 | `@ekstra/controls-web` metadata API | Preview | Public source exists, first npm release still pending |
 | `pointer.basic` profile | Supported | Primary current profile |
 | `pointer.precision` profile | Supported | Public metadata profile, no dedicated starter yet |
-| `presentation.remote` profile | Preview | Public metadata, starter not shipped yet |
+| `presentation.remote` profile | Supported | Backed by a public starter |
 | `orbit.3d` profile | Preview | Public metadata, starter not shipped yet |
 | `kiosk.nav` profile | Preview | Public metadata |
 | `media.remote` profile | Preview | Public metadata |
@@ -37,7 +38,6 @@ That distinction matters because the internal Ekstra platform is broader than th
 | `doc.scroll` profile | Experimental | Directional public metadata |
 | `model.inspect` profile | Experimental | Directional public metadata |
 | `pointer.relaxed` profile | Experimental | Directional public metadata |
-| `presentation-remote` starter | Directional | Planned next public starter |
 | `orbit-3d` starter | Directional | Planned next public starter |
 
 ## Modality Coverage
@@ -56,6 +56,7 @@ The safe external claim today is:
 
 - Ekstra has a real public browser wedge
 - that wedge is centered on phone IMU plus browser motion consumption
+- that wedge now includes both pointer and presentation flows
 - the profile layer is real, but not all profiles are equally productized yet
 
 ## Read Next

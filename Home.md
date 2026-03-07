@@ -40,6 +40,7 @@ Available now:
 - a hosted sandbox for evaluation and prototyping
 - a browser-first phone IMU path with no native app install
 - a reference starter, `web-phone-pointer`
+- a second supported starter, `presentation-remote`
 - a self-hosted Docker path
 - a public controls package surface
 
@@ -88,7 +89,7 @@ The current public repo is not the whole platform. It is the first external deve
 
 That surface is intentionally narrower than the internal runtime:
 
-- one primary supported starter
+- two supported starters
 - one hosted browser sandbox
 - one explicit browser-facing contract
 - one public control-profile package surface
@@ -110,8 +111,9 @@ If you are new to Ekstra, read in this order:
 6. [Architecture](Architecture)
 7. [Control Profiles](Control-Profiles)
 8. [Web Phone Pointer](Web-Phone-Pointer)
-9. [Future Direction](Future-Direction)
-10. [AI-Native Development](AI-Native-Development)
+9. [Presentation Remote](Presentation-Remote)
+10. [Future Direction](Future-Direction)
+11. [AI-Native Development](AI-Native-Development)
 
 ## Public Surfaces
 

@@ -12,7 +12,7 @@ If you want the second path first, read [Why Ekstra OS](Why-Ekstra-OS) and [Arch
 The fastest public path today is:
 
 1. open the live reference demo
-2. clone and run the `web-phone-pointer` starter locally
+2. clone and run `web-phone-pointer` or `presentation-remote` locally
 
 Live reference demo:
 
@@ -20,7 +20,7 @@ Live reference demo:
 https://ekstra.ai/build-with-ekstra/demo
 ```
 
-The fastest local build path is still the hosted sandbox plus the `web-phone-pointer` starter.
+The fastest local build path is still the hosted sandbox plus one of the supported starters.
 
 Prerequisites:
 
@@ -31,6 +31,14 @@ Prerequisites:
 ```powershell
 git clone https://github.com/imxdemetri/build-with-ekstra
 cd build-with-ekstra\starters\web-phone-pointer
+python -m http.server 8080
+```
+
+Or:
+
+```powershell
+git clone https://github.com/imxdemetri/build-with-ekstra
+cd build-with-ekstra\starters\presentation-remote
 python -m http.server 8080
 ```
 
@@ -53,7 +61,7 @@ Before you integrate seriously, read:
 - [Public Contract](Public-Contract)
 - [Support Status](Support-Status)
 
-This proves the first public end-to-end slice:
+This proves the current public end-to-end slice:
 
 ```text
 Phone browser -> phone IMU ingest -> runtime -> WebSocket bridge -> web app
@@ -61,7 +69,7 @@ Phone browser -> phone IMU ingest -> runtime -> WebSocket bridge -> web app
 
 ## What This Starter Is
 
-`web-phone-pointer` is a reference starter. It is not the entire Ekstra vision and it is not the final cursor library.
+The supported starters are reference starters. They are not the entire Ekstra vision and they are not the final control-library surface.
 
 It exists to prove:
 
@@ -69,6 +77,7 @@ It exists to prove:
 - no native app install for the phone flow
 - hosted runtime consumption from a web product
 - separation between runtime, control profile, and app behavior
+- more than one interaction pattern on the same browser motion substrate
 
 ## What To Read Next
 
@@ -78,4 +87,5 @@ It exists to prove:
 - [Core Concepts](Core-Concepts)
 - [Architecture](Architecture)
 - [Web Phone Pointer](Web-Phone-Pointer)
+- [Presentation Remote](Presentation-Remote)
 - [Hosted Sandbox](Hosted-Sandbox)

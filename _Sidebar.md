@@ -10,6 +10,7 @@
 - [Control Profiles](Control-Profiles)
 - [Web Phone Pointer](Web-Phone-Pointer)
 - [Presentation Remote](Presentation-Remote)
+- [Signals Beyond Human Input](Signals-Beyond-Human-Input)
 - [Hosted Sandbox](Hosted-Sandbox)
 - [Self-Hosted Docker](Self-Hosted-Docker)
 - [Future Direction](Future-Direction)

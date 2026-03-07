@@ -6,7 +6,7 @@
 
 Ekstra exists because motion is already everywhere, but software still treats it as a one-off feature.
 
-Phones carry IMUs. Cameras track faces, hands, and pose. XR hardware tracks space. Radios can sense presence and movement through CSI. Devices are not the missing piece. The missing piece is the layer that turns all of that sensing into a stable, developer-friendly capability that products can actually build on.
+Phones carry IMUs. Cameras track faces, hands, and pose. XR hardware tracks space. Radios can sense presence and movement through CSI. Machines move through factories and homes. Vehicles move through networks and cities. Weather, ocean, and transit systems publish live state that can become motion-relevant context. Devices are not the missing piece. The missing piece is the layer that turns all of that sensing and live state into a stable, developer-friendly capability that products can actually build on.
 
 That is what Ekstra.OS is intended to be: a local-first motion runtime layer that sits between sensing and software.
 
@@ -15,7 +15,7 @@ It is not a general-purpose operating system. It is an OS-grade motion subsystem
 - ingest motion from heterogeneous providers
 - normalize it into canonical runtime data
 - turn raw motion into higher-order semantics when needed
-- route those semantics into surfaces, actions, and applications
+- route those semantics into surfaces, actions, automations, and receivers
 - let developers build products without coupling themselves to one device or one tracking stack
 
 ## Why This Matters
@@ -29,7 +29,33 @@ Our belief is simple:
 - motion should be a primitive, not a novelty
 - surfaces should not depend on provider type
 - providers should not emit app actions
-- the same motion substrate should be able to power web apps, kiosks, desktops, robots, and ambient environments
+- the same motion substrate should be able to power web apps, kiosks, desktops, robots, buildings, and ambient environments
+
+## Beyond Human Input
+
+The first public starter path is human-centered because it is the fastest thing a developer can try with hardware they already have. A phone and a browser are enough to prove the loop.
+
+That is not the total scope.
+
+Ekstra is intended to support motion and motion-relevant state from:
+
+- people
+- machines
+- rooms and buildings
+- vehicles and fleets
+- ambient and environmental sensing
+- public real-time feeds such as weather, transit, and ocean data
+
+The matching receiver side is also broader than the current browser wedge:
+
+- web applications
+- presentations and dashboards
+- doors, lighting, and room systems
+- smart homes and building automations
+- robots and IoT systems
+- city-scale and infrastructure-facing control surfaces
+
+The core idea is simple. Not all useful actions come from a human gesture. Some come from machine state, environmental change, or system-level motion that should be routed into a valid receiver.
 
 ## What Is Real Today
 
@@ -59,11 +85,13 @@ The longer arc is larger than cursor control.
 
 We are building toward a motion layer that can:
 
-- ingest from phones, cameras, XR devices, CSI, and future providers
+- ingest from phones, cameras, XR devices, CSI, public real-time feeds, and future providers
 - fuse multiple providers around one actor or one environment
 - produce reusable interaction semantics instead of app-specific hacks
 - support control profiles for pointer, presentation, navigation, 3D inspection, accessibility, media control, and more
-- let ambient environments respond to motion without every product rebuilding the sensing stack from scratch
+- let ambient environments, machines, and larger systems respond without every product rebuilding the sensing stack from scratch
+
+That includes routing toward more than a browser tab. Over time the receiver side can include homes, doors, displays, robots, transit surfaces, and other valid action targets.
 
 If this succeeds, the result is not "another gesture app." The result is a missing software layer becoming available to developers.
 
@@ -94,6 +122,8 @@ That surface is intentionally narrower than the internal runtime:
 - one explicit browser-facing contract
 - one public control-profile package surface
 
+The browser wedge is the easiest public entry point. It is not the total architectural scope.
+
 If you want the exact supported boundary, read:
 
 - [Public Contract](Public-Contract)
@@ -112,8 +142,9 @@ If you are new to Ekstra, read in this order:
 7. [Control Profiles](Control-Profiles)
 8. [Web Phone Pointer](Web-Phone-Pointer)
 9. [Presentation Remote](Presentation-Remote)
-10. [Future Direction](Future-Direction)
-11. [AI-Native Development](AI-Native-Development)
+10. [Signals Beyond Human Input](Signals-Beyond-Human-Input)
+11. [Future Direction](Future-Direction)
+12. [AI-Native Development](AI-Native-Development)
 
 ## Public Surfaces
 

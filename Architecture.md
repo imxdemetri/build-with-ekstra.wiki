@@ -5,8 +5,8 @@ Ekstra is easiest to understand as a layered motion subsystem, not as a single a
 ## The Layer Stack
 
 ```text
-Applications and surfaces
-  -> web apps, kiosks, dashboards, robots, environments
+Applications, automations, and receivers
+  -> web apps, kiosks, dashboards, robots, homes, doors, infrastructure
 
 Control profiles and surface packs
   -> pointer, presentation, orbit, accessibility, product defaults
@@ -18,7 +18,7 @@ Motion state and fusion
   -> normalization, smoothing, confidence, actor and frame handling
 
 Providers and perception
-  -> phone IMU, camera, XR, CSI, future sensors
+  -> phone IMU, camera, XR, CSI, machine signals, public feeds, future sensors
 
 Runtime transport and policy
   -> registration, sessions, security, audit, routing, recording
@@ -40,6 +40,8 @@ Phone browser
 
 This is enough for direct motion-driven products that want to interpret `motion.samples` themselves.
 
+It is the easiest public wedge, not the full platform boundary.
+
 ## The Higher-Level Gesture Flow
 
 When you want reusable gesture semantics and action routing, the flow extends:
@@ -54,6 +56,21 @@ motion.samples
 ```
 
 This is how the platform can support reusable controls without hardwiring app behavior into providers.
+
+## Source Horizon
+
+The source side of the platform is broader than human gesture.
+
+Over time the runtime can accept motion and motion-relevant state from:
+
+- people
+- machines
+- rooms and buildings
+- vehicles
+- ambient sensing systems
+- public real-time feeds such as transit, weather, or ocean data
+
+Some of these enter as direct physical observations. Some enter as live operational streams. The runtime job is still the same: normalize, route, and preserve legibility.
 
 ## Why The Runtime Exists
 
@@ -95,6 +112,21 @@ Phones, cameras, and XR cover explicit interaction well. CSI and related ambient
 - multi-actor context
 
 This is part of the future direction, not a claim that every CSI workflow is already polished for public developers today.
+
+## Receiver Horizon
+
+The receiver side is also broader than web UI.
+
+Ekstra can be thought of as provider-to-receiver infrastructure, where the receiver may be:
+
+- a browser product
+- a smart-home scene
+- a door or room control
+- a robot or actuator
+- a signage or dashboard surface
+- a building or city-facing service
+
+That matters because the platform is not just about seeing motion. It is about routing motion into action safely and coherently.
 
 ## Core Versus Extension
 

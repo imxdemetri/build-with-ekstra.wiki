@@ -24,11 +24,25 @@ Not for the current browser-first phone IMU flow.
 
 That is one of the key reasons the first public starter uses a phone browser.
 
-## Is the current public starter the whole product?
+## Is Ekstra only for web apps and phone gestures?
 
 No.
 
-`web-phone-pointer` is the first public reference slice. It proves the hosted browser path and the control-profile model. It is not the full product catalog.
+The public repo is browser-first because that is the lowest-friction way for developers to try the platform. The larger platform direction is broader:
+
+- human motion
+- machine motion
+- ambient and environmental sensing
+- public real-time feeds
+- routing into applications, devices, homes, buildings, and other receivers
+
+The browser wedge is the current public entry point, not the complete system boundary.
+
+## Are the current public starters the whole product?
+
+No.
+
+`web-phone-pointer` and `presentation-remote` are public reference slices. They prove the hosted browser path and the control-profile model. They are not the full product catalog.
 
 ## Are all named control profiles fully shipped today?
 

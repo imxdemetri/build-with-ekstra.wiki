@@ -21,11 +21,12 @@ Today it is the fastest way to try:
 
 ## Current Public Endpoints
 
-- frontdoor: `https://frontdoor-production.up.railway.app/`
-- websocket: `wss://wsbridge-production-2ec6.up.railway.app/ws`
-- phone controller: `https://frontdoor-production.up.railway.app/examples/phone_imu_controller/index.html`
-- phone ingest: `https://frontdoor-production.up.railway.app/api/phone-imu/ingest`
-- phone health: `https://frontdoor-production.up.railway.app/api/phone-imu/health`
+- developer landing: `https://ekstra.ai/build-with-ekstra`
+- live demo: `https://ekstra.ai/build-with-ekstra/demo`
+- websocket: `wss://ekstra.ai/ws`
+- phone controller: `https://ekstra.ai/build-with-ekstra/controller`
+- phone ingest: `https://ekstra.ai/api/phone-imu/ingest`
+- phone health: `https://ekstra.ai/api/phone-imu/health`
 
 ## What It Is For
 

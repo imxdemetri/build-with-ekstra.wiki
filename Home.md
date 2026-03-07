@@ -98,7 +98,7 @@ If you are new to Ekstra, read in this order:
 ## Public Surfaces
 
 - Repo: `https://github.com/imxdemetri/build-with-ekstra`
-- Docs site: `https://imxdemetri.github.io/build-with-ekstra/`
+- Developer landing: `https://ekstra.ai/build-with-ekstra`
 - Wiki: `https://github.com/imxdemetri/build-with-ekstra/wiki`
 - Project board: `https://github.com/users/imxdemetri/projects/1`
 

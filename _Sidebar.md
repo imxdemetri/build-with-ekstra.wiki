@@ -1,12 +1,15 @@
 ## Build with Ekstra
 
 - [Home](Home)
+- [Why Ekstra OS](Why-Ekstra-OS)
 - [Getting Started](Getting-Started)
 - [Core Concepts](Core-Concepts)
 - [Architecture](Architecture)
-- [Hosted Sandbox](Hosted-Sandbox)
-- [Self-Hosted Docker](Self-Hosted-Docker)
 - [Control Profiles](Control-Profiles)
 - [Web Phone Pointer](Web-Phone-Pointer)
+- [Hosted Sandbox](Hosted-Sandbox)
+- [Self-Hosted Docker](Self-Hosted-Docker)
+- [Future Direction](Future-Direction)
+- [AI-Native Development](AI-Native-Development)
 - [Security and Privacy](Security-and-Privacy)
 - [FAQ](FAQ)

@@ -13,6 +13,17 @@ The sandbox is a shared hosted Ekstra deployment that exposes:
 - a public phone ingest endpoint
 - a public WebSocket bridge for browser apps
 
+## What Is Publicly Supported In The Sandbox
+
+For the current preview, the supported browser-facing pieces are:
+
+- the `ekstra.ai/build-with-ekstra` landing and demo routes
+- the WebSocket bridge at `wss://ekstra.ai/ws`
+- the phone IMU ingest and health endpoints
+- the `web-phone-pointer` starter flow
+
+For exact payloads and topic shapes, read [Public Contract](Public-Contract).
+
 Today it is the fastest way to try:
 
 - browser-based phone pairing
@@ -41,6 +52,21 @@ Today it is the fastest way to try:
 - sensitive workloads
 - final custom domain strategy
 - high-isolation deployment needs
+
+## Current Guarantees
+
+Today the sandbox provides:
+
+- HTTPS browser and phone endpoints
+- a live browser event stream for the public starter flow
+- a current reference implementation for evaluation and prototyping
+
+It does not provide:
+
+- uptime or latency SLA commitments
+- durable event replay guarantees through the browser bridge
+- production tenant isolation
+- stability guarantees for undocumented topics or fields
 
 ## Why We Offer It
 

@@ -82,18 +82,36 @@ That means our direction favors:
 
 We do not think this should be hidden. We think it is the right way to build.
 
+## Public Reality
+
+The current public repo is not the whole platform. It is the first external developer surface.
+
+That surface is intentionally narrower than the internal runtime:
+
+- one primary supported starter
+- one hosted browser sandbox
+- one explicit browser-facing contract
+- one public control-profile package surface
+
+If you want the exact supported boundary, read:
+
+- [Public Contract](Public-Contract)
+- [Support Status](Support-Status)
+
 ## Read This Wiki In Order
 
 If you are new to Ekstra, read in this order:
 
 1. [Why Ekstra OS](Why-Ekstra-OS)
 2. [Getting Started](Getting-Started)
-3. [Core Concepts](Core-Concepts)
-4. [Architecture](Architecture)
-5. [Control Profiles](Control-Profiles)
-6. [Web Phone Pointer](Web-Phone-Pointer)
-7. [Future Direction](Future-Direction)
-8. [AI-Native Development](AI-Native-Development)
+3. [Public Contract](Public-Contract)
+4. [Support Status](Support-Status)
+5. [Core Concepts](Core-Concepts)
+6. [Architecture](Architecture)
+7. [Control Profiles](Control-Profiles)
+8. [Web Phone Pointer](Web-Phone-Pointer)
+9. [Future Direction](Future-Direction)
+10. [AI-Native Development](AI-Native-Development)
 
 ## Public Surfaces
 

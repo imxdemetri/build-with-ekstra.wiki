@@ -3,6 +3,8 @@
 - [Home](Home)
 - [Why Ekstra OS](Why-Ekstra-OS)
 - [Getting Started](Getting-Started)
+- [Public Contract](Public-Contract)
+- [Support Status](Support-Status)
 - [Core Concepts](Core-Concepts)
 - [Architecture](Architecture)
 - [Control Profiles](Control-Profiles)

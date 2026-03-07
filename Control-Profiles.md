@@ -24,22 +24,22 @@ The current public developer surface is intentionally honest:
 
 That distinction matters. Today, the profile family is partly shipped and partly directional.
 
-## Current Profile Family
+## Current Profile Matrix
 
-The current catalog direction includes:
+| Export | Profile ID | Status | Starter | Notes |
+| --- | --- | --- | --- | --- |
+| `pointerBasic` | `pointer.basic` | Supported | `web-phone-pointer` | Primary supported public profile |
+| `pointerPrecision` | `pointer.precision` | Supported | none | Public metadata profile |
+| `presentationRemote` | `presentation.remote` | Preview | planned | Starter not yet shipped |
+| `orbit3d` | `orbit.3d` | Preview | planned | Starter not yet shipped |
+| `kioskNav` | `kiosk.nav` | Preview | none | Public metadata profile |
+| `mediaRemote` | `media.remote` | Preview | none | Public metadata profile |
+| `accessibilityNav` | `accessibility.nav` | Experimental | none | Directional public metadata |
+| `docScroll` | `doc.scroll` | Experimental | none | Directional public metadata |
+| `modelInspect` | `model.inspect` | Experimental | none | Directional public metadata |
+| `relaxedPointer` | `pointer.relaxed` | Experimental | none | Directional public metadata |
 
-- `pointerBasic`
-- `pointerPrecision`
-- `presentationRemote`
-- `orbit3d`
-- `kioskNav`
-- `mediaRemote`
-- `accessibilityNav`
-- `docScroll`
-- `modelInspect`
-- `relaxedPointer`
-
-Interpret this correctly:
+Interpret that correctly:
 
 - `web-phone-pointer` is the first end-to-end public slice
 - the package-level profile catalog shows where the controls surface is going
@@ -76,3 +76,9 @@ Those are exactly the behaviors that should evolve quickly at the profile layer.
 Ekstra is more than a pointer system. Pointer control is simply the easiest public proof of the model.
 
 The larger goal is a reusable family of motion-native control systems that can be adopted across products without every team rebuilding the sensing and runtime foundation under them.
+
+## Read Next
+
+- [Support Status](Support-Status)
+- [Web Phone Pointer](Web-Phone-Pointer)
+- [Future Direction](Future-Direction)

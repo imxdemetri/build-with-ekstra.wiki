@@ -32,6 +32,25 @@ For the current phone IMU browser flow:
 - iPhone Safari generally requires HTTPS for motion permission
 - permission must be granted intentionally by the user
 
+## Public Preview Security Boundary
+
+The current public sandbox should be treated as:
+
+- shared preview infrastructure
+- suitable for onboarding and prototype validation
+- unsuitable for regulated or high-sensitivity production workloads
+
+If you need stronger privacy, retention control, or isolation, self-host the runtime.
+
+## Current Operational Expectations
+
+Developers should assume:
+
+- the browser bridge is a live stream, not a durable ledger
+- reconnects can introduce observation gaps
+- downstream actions should be designed to be safe under reconnects, retries, or confirmations
+- public sandbox behavior can evolve faster than a production service
+
 ## Honest Maturity
 
 Security work exists in the broader platform, but the public sandbox should still be treated as a developer preview environment.

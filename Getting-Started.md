@@ -9,7 +9,18 @@ If you want the second path first, read [Why Ekstra OS](Why-Ekstra-OS) and [Arch
 
 ## Fastest First Run
 
-The fastest public path today is the hosted sandbox plus the `web-phone-pointer` starter.
+The fastest public path today is:
+
+1. open the live reference demo
+2. clone and run the `web-phone-pointer` starter locally
+
+Live reference demo:
+
+```text
+https://ekstra.ai/build-with-ekstra/demo
+```
+
+The fastest local build path is still the hosted sandbox plus the `web-phone-pointer` starter.
 
 Prerequisites:
 
@@ -37,6 +48,11 @@ http://127.0.0.1:8080/index.html?wsUrl=wss%3A%2F%2Fekstra.ai%2Fws&controllerBase
 4. Tap `Start Streaming`.
 5. Watch motion samples reach the web app through the hosted runtime.
 
+Before you integrate seriously, read:
+
+- [Public Contract](Public-Contract)
+- [Support Status](Support-Status)
+
 This proves the first public end-to-end slice:
 
 ```text
@@ -57,6 +73,8 @@ It exists to prove:
 ## What To Read Next
 
 - [Why Ekstra OS](Why-Ekstra-OS)
+- [Public Contract](Public-Contract)
+- [Support Status](Support-Status)
 - [Core Concepts](Core-Concepts)
 - [Architecture](Architecture)
 - [Web Phone Pointer](Web-Phone-Pointer)

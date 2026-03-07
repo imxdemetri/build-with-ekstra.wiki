@@ -1,4 +1,6 @@
-![Ekstra logo](https://raw.githubusercontent.com/imxdemetri/build-with-ekstra/main/site/assets/ekstra-mark.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/imxdemetri/build-with-ekstra/main/site/assets/ekstra-logo.png" alt="Ekstra logo" width="180" />
+</p>
 
 # Build with Ekstra Wiki
 

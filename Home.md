@@ -122,6 +122,7 @@ If you are new to Ekstra, read in this order:
 
 ## Community
 
+- Email: `info@ekstra.ai`
 - Telegram: `https://t.me/ekstraai`
 - X: `https://x.com/ekstraai`
 - GitHub issues: `https://github.com/imxdemetri/build-with-ekstra/issues`

@@ -50,6 +50,7 @@ We do not hide that. We support AI-native development and believe motion should 
 
 ## Where should I ask questions or report problems?
 
+- Email for general contact: `info@ekstra.ai`
 - GitHub issues for bugs and docs corrections
 - Telegram for community support: `https://t.me/ekstraai`
 - X for public updates: `https://x.com/ekstraai`
